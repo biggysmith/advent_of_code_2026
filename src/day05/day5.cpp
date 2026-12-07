@@ -23,7 +23,7 @@ buttons_t load_input(const std::string& file){
     while(std::getline(fs, line)) {
         std::string token;
         std::stringstream ss(line);
-         while(ss >> token){
+        while(ss >> token){
             if(token[1] == '*'){
                 ret.push_back({ button_t::mul, token[2]-'0', 0 });
             }else if(token[1] == '/'){
