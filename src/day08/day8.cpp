@@ -31,7 +31,7 @@ uint64_t triangular(uint64_t n) {
     return n * (n + 1) / 2;
 };
 
-std::string triangular_expand(const std::string& seed, uint64_t offset, size_t length)
+std::string triangular_step_back(const std::string& seed, uint64_t offset, size_t length)
 {
     std::string password;
 
@@ -59,7 +59,7 @@ std::string triangular_expand(const std::string& seed, uint64_t offset, size_t l
 
 std::string process(const situation_t& situation, uint64_t offset)
 {
-    return triangular_expand(situation.seed, offset + situation.start - 1, situation.length);
+    return triangular_step_back(situation.seed, offset + situation.start - 1, situation.length);
 }
 
 void main()
