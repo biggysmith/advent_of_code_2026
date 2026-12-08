@@ -27,8 +27,8 @@ situation_t load_input(const std::string& file) {
 // triangular root of x (inverse triangular number) is n = sqrt(8 * x + 1) - 1) / 2 see: https://en.wikipedia.org/wiki/Triangular_number
 // work backwards to figure out which seed char the current char could come from
 
-uint64_t triangular(uint64_t x) {
-    return x * (x + 1) / 2;
+uint64_t triangular(uint64_t n) {
+    return n * (n + 1) / 2;
 };
 
 std::string triangular_expand(const std::string& seed, uint64_t offset, size_t length)
