@@ -1,4 +1,5 @@
 #include <vector>
+#include <numeric>
 
 template<typename Z = long long>
 struct rational {
