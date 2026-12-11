@@ -137,7 +137,12 @@ uint64_t part2(const instructions_t& instructions)
         }
     }
 
-    return intervals.front().count;
+    for(auto& interval : intervals) {
+        if(interval.lo <= 2026 && 2026 <= interval.hi){
+            return interval.count;
+        }
+    }
+    return 0;
 }
 
 void main()
